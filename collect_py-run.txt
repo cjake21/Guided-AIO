@@ -1,1 +1,1 @@
-/dev/serial/by-id/usb-CubePilot_CubeOrange+_3E003A001251333232393436-if00 | CubeOrange+
+systemctl --user show satgs-activemq.service --property=LoadState,ActiveState,SubState,FragmentPath,Result,ExecMainStatus
