@@ -1,0 +1,12 @@
+satgs_app=$(python3 -c 'import json,pathlib; print(json.loads((pathlib.Path.home()/".config/satgs/operator.json").read_text())["application"])') || exit 1
+
+satgs_today_dir=$(mktemp -d "$HOME/satgs-today.XXXXXX") || exit 1
+satgs_today_csv="$satgs_today_dir/sat_db.csv"
+
+printf '%s\n' 'norad_id,name,tle,date,txids' > "$satgs_today_csv"
+
+env STOMP_SKIP_HOSTNAME_SCAN=1 "$satgs_app/bin/add_tle" \
+  25544 --satfile "$satgs_today_csv"
+
+cat "$satgs_today_csv"
+printf '\nLocal TLE CSV: %s\n' "$satgs_today_csv"
