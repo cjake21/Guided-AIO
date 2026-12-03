@@ -1,1 +1,72 @@
-python3 - <<'PY' import json from pathlib import Path root = Path.home() / 'satgs/station' keys = ('attempt_id', 'operation', 'category', 'message', 'state', 'submission', 'has_observation', 'pan', 'tilt', 'status_bytes', 'step_phase', 'steps', 'exchanges', 'elapsed_seconds', 'cleanup_error') first = root / 'bench-737255cf01874347b071056378cd1f6a-result.json' paths = [first] if first.exists() else [] for path in sorted(root.glob('bench-*-result.json'), key=lambda p: p.stat().st_mtime, reverse=True): data = json.loads(path.read_text()) if data.get('category') == 'serial_failure': if path not in paths: paths.append(path) break for path in paths: data = json.loads(path.read_text()) print(path.name) print(json.dumps({key: data.get(key) for key in keys}, indent=2)) if not paths: print('Neither saved result was found.') PY
+admin@guided-arrow-aio-01:~/satgs/station $ cat bench-737255cf01874347b071056378cd1f6a-result.json
+{
+  "attempt_id": "737255cf01874347b071056378cd1f6a",
+  "automatic_readback": true,
+  "category": "deadline",
+  "elapsed_seconds": 1.0003236480988562,
+  "finished_monotonic": 1302714.396530519,
+  "operation": "status",
+  "partial": false,
+  "physical_state": "indeterminate",
+  "possible_motion": false,
+  "ptu_id": 1,
+  "query_only": false,
+  "recorded": true,
+  "recording_errors": [],
+  "release_identity": {
+    "distributions": {
+      "meteor_api": "2.2.0+station.20261203.2",
+      "pixhawk": "0.0.1+station.20261203.4",
+      "ptu_control": "0.0.1+station.20261203.5",
+      "satgs": "0.0.1+station.20261203.5",
+      "serialptu": "0.0.1+station.20261203.3",
+      "stomp.py": "8.1.0+bench.20261117.1"
+    },
+    "evidence": "package_metadata_only",
+    "source_bytes_verified": false,
+    "target_installation_verified": false
+  },
+  "result_recorded": true,
+  "schema": "satgs-bench-operation.v1",
+  "selected_context": {
+    "device_identity": {
+      "driver": "pl2303",
+      "interface_number": "00",
+      "product_id": "23a3",
+      "serial_number": "EBCUb14C705",
+      "vendor_id": "067b"
+    },
+    "equipment_label": "Pelican QPT130",
+    "exchange_timeout_seconds": 1,
+    "frame": "mechanical-pan-tilt-degrees.v1",
+    "max_change_degrees": 360,
+    "model": "QPT130",
+    "no_go_rectangle": null,
+    "observation_max_age_seconds": 5,
+    "pan_max": 215,
+    "pan_min": -215,
+    "protocol": "PTCR20",
+    "protocol_address": null,
+    "schema": "ptu-manual-context.v1",
+    "serial_settings": {
+      "baudrate": 9600,
+      "bytesize": 8,
+      "dsrdtr": false,
+      "dtr": true,
+      "parity": "N",
+      "port": "/dev/serial/by-id/usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0",
+      "rts": true,
+      "rtscts": false,
+      "stopbits": 1,
+      "xonxoff": false
+    },
+    "session_id": "1c9968d97f52e4bc0ef137150477dd2c1e8b76356a38fb5eab932904eca2d331",
+    "tilt_max": 0,
+    "tilt_min": -90
+  },
+  "started_monotonic": 1302713.396206871,
+  "started_recorded": true,
+  "submission": "unknown",
+  "transport": "tls-broker",
+  "wall_clock_quality": "unconfirmed"
+}
