@@ -1,1 +1,6 @@
-systemctl --user --no-pager show satgs-activemq.service --property=LoadState,LoadError,FragmentPath,UnitFileState,NeedDaemonReload
+admin@guided-arrow-aio-01:~/Downloads/satgs-full-msel-20261203.3 $ systemctl --user --no-pager show satgs-activemq.service --property=LoadState,LoadError,FragmentPath,UnitFileState,NeedDaemonReload
+LoadState=bad-setting
+FragmentPath=/home/admin/.config/systemd/user/satgs-activemq.service
+UnitFileState=linked
+NeedDaemonReload=no
+LoadError=org.freedesktop.systemd1.BadUnitSetting "Unit satgs-activemq.service has a bad unit file setting."
