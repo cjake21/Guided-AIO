@@ -1,0 +1,305 @@
+1.
+  Operation: status
+  Physical state: indeterminate
+  Started monotonic: 1302727.515787882
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.5
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.5
+      Pixhawk: 0.0.1+station.20261203.4
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Category: deadline
+  Submission: unknown
+  Possible motion: No
+  Finished monotonic: 1302728.516139751
+  Elapsed seconds: 1.0003518690355122
+  Automatic readback: Yes
+  Started recorded: No
+  Result recorded: No
+  Recorded: No
+  Automatic failure repeat: Yes
+  First failure attempt id: 737255cf01874347b071056378cd1f6a
+2.
+  Operation: status
+  Physical state: indeterminate
+  Started monotonic: 1302731.070984602
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.5
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.5
+      Pixhawk: 0.0.1+station.20261203.4
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Category: deadline
+  Submission: unknown
+  Possible motion: No
+  Finished monotonic: 1302732.071436971
+  Elapsed seconds: 1.0004523689858615
+  Automatic readback: Yes
+  Started recorded: No
+  Result recorded: No
+  Recorded: No
+  Automatic failure repeat: Yes
+  First failure attempt id: 737255cf01874347b071056378cd1f6a
+3.
+  Operation: status
+  Physical state: indeterminate
+  Started monotonic: 1302734.656074933
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.5
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.5
+      Pixhawk: 0.0.1+station.20261203.4
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Category: deadline
+  Submission: unknown
+  Possible motion: No
+  Finished monotonic: 1302735.656382377
+  Elapsed seconds: 1.0003074440173805
+  Automatic readback: Yes
+  Started recorded: No
+  Result recorded: No
+  Recorded: No
+  Automatic failure repeat: Yes
+  First failure attempt id: 737255cf01874347b071056378cd1f6a
+4.
+  Operation: status
+  Physical state: indeterminate
+  Started monotonic: 1302738.203635116
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.5
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.5
+      Pixhawk: 0.0.1+station.20261203.4
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Category: deadline
+  Submission: unknown
+  Possible motion: No
+  Finished monotonic: 1302739.20395956
+  Elapsed seconds: 1.0003244439139962
+  Automatic readback: Yes
+  Started recorded: No
+  Result recorded: No
+  Recorded: No
+  Automatic failure repeat: Yes
+  First failure attempt id: 737255cf01874347b071056378cd1f6a
+5.
+  Operation: status
+  Physical state: indeterminate
+  Started monotonic: 1302741.765846188
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.5
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.5
+      Pixhawk: 0.0.1+station.20261203.4
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Category: deadline
+  Submission: unknown
+  Possible motion: No
+  Finished monotonic: 1302742.766145484
+  Elapsed seconds: 1.0002992961090058
+  Automatic readback: Yes
+  Started recorded: No
+  Result recorded: No
+  Recorded: No
+  Automatic failure repeat: Yes
+  First failure attempt id: 737255cf01874347b071056378cd1f6a
