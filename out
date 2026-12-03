@@ -1,0 +1,23 @@
+bench-7bf6e29e37524a579a3cf993930f6db6-result.json
+{
+  "operation": "stop",
+  "category": "serial_failure",
+  "state": "stop_failed",
+  "status_bytes": "",
+  "steps": null,
+  "exchanges": [
+    {
+      "category": "stale-response",
+      "finished_monotonic": 1297255.504570236,
+      "operation": "stop",
+      "request": "02311b82000000003303",
+      "response": "",
+      "response_truncated": false,
+      "sequence": 453,
+      "started_monotonic": 1297255.503979347,
+      "submission": "complete",
+      "timing_reference": "owner-process-monotonic",
+      "written": 10
+    }
+  ]
+}
