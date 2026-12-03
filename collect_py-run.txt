@@ -1,1 +1,7 @@
-systemctl --user show satgs-activemq.service --property=LoadState,ActiveState,SubState,FragmentPath,Result,ExecMainStatus
+admin@guided-arrow-aio-01:~/satgs/station $ systemctl --user show satgs-activemq.service --property=LoadState,ActiveState,SubState,FragmentPath,Result,ExecMainStatus
+Result=success
+ExecMainStatus=0
+LoadState=bad-setting
+ActiveState=inactive
+SubState=dead
+FragmentPath=/home/admin/.config/systemd/user/satgs-activemq.service
