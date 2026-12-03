@@ -1,0 +1,11 @@
+env STOMP_SKIP_HOSTNAME_SCAN=1 "$satgs_app/bin/python" - "$satgs_today_csv" <<'PY'
+import sys
+import niquests
+from satgs.pass_finder import add_sat_to_db
+
+original_get = niquests.get
+niquests.get = lambda url, **kwargs: original_get(url, **(kwargs | {"timeout": 30}))
+
+sys.argv = ["add_tle", "25544", "--satfile", sys.argv[1]]
+add_sat_to_db()
+PY
