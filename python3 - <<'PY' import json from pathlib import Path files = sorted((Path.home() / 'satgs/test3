@@ -1,0 +1,13 @@
+python3 - <<'PY'
+import json
+from pathlib import Path
+files = sorted((Path.home() / 'satgs/station').glob('bench-*-result.json'), key=lambda p: p.stat().st_mtime, reverse=True)
+for path in files:
+    data = json.loads(path.read_text())
+    if data.get('category') == 'serial_failure':
+        print(path.name)
+        print(json.dumps({k: data.get(k) for k in ('operation', 'category', 'state', 'status_bytes', 'steps', 'exchanges')}, indent=2))
+        break
+else:
+    print('No saved serial_failure result found.')
+PY
