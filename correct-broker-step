@@ -1,0 +1,814 @@
+1.
+  Operation: step
+  Physical state: indeterminate
+  Started monotonic: 1299815.982582432
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.3
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.3
+      Pixhawk: 0.0.1
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Step degrees: 50.0
+  Step direction: left
+  Steps:
+    1.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 0
+      Encoded tilt units: 0
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 110
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631bf1b83d2ff000000a003
+          Response truncated: No
+          Started monotonic: 1299815.995172339
+          Finished monotonic: 1299816.026727728
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 109
+      Observed at: 2026-12-02T17:30:05.842808Z
+      Operation: 2
+      Pan: 95.9
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 0
+      Requested pan: 0.0
+      Requested tilt: 0.0
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 51
+      State: connected
+      Status bytes: 000000
+      Submission: none
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: status
+    2.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 459
+      Encoded tilt units: -46
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 111
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631c01b83d2ff000000df03
+          Response truncated: No
+          Started monotonic: 1299816.031935617
+          Finished monotonic: 1299816.06313271
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 110
+      Observed at: 2026-12-02T17:30:05.879217Z
+      Operation: 3
+      Pan: 96.0
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 52
+      Requested pan: 45.9
+      Requested tilt: -4.6
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 52
+      State: connected
+      Status bytes: 000000
+      Submission: none
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: preview
+  Step phase: preview
+  Category: context_changed
+  Message: Position changed while preparing the relative step.
+  Submission: none
+  Finished monotonic: 1299816.066759673
+  Elapsed seconds: 0.08417724096216261
+  Started recorded: Yes
+  Result recorded: Yes
+  Recorded: Yes
+  Partial: No
+  Recording errors: None
+2.
+  Operation: manual
+  Physical state: indeterminate
+  Started monotonic: 1299833.91433468
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.3
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.3
+      Pixhawk: 0.0.1
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Step degrees: 50.0
+  Step direction: No data
+  Category: ok
+  Submission: none
+  Manual enabled: Yes
+  Operation code: manual
+  Finished monotonic: 1299833.922677421
+  Elapsed seconds: 0.008342741057276726
+  Started recorded: Yes
+  Result recorded: Yes
+  Recorded: Yes
+  Partial: No
+  Recording errors: None
+3.
+  Operation: step
+  Physical state: indeterminate
+  Started monotonic: 1299835.902445531
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.3
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.3
+      Pixhawk: 0.0.1
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Step degrees: 50.0
+  Step direction: left
+  Steps:
+    1.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 0
+      Encoded tilt units: 0
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 119
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631c01b83d2ff000000df03
+          Response truncated: No
+          Started monotonic: 1299835.918047735
+          Finished monotonic: 1299835.949279457
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 118
+      Observed at: 2026-12-02T17:30:25.765381Z
+      Operation: 2
+      Pan: 96.0
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 0
+      Requested pan: 0.0
+      Requested tilt: 0.0
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 60
+      State: connected
+      Status bytes: 000000
+      Submission: none
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: status
+    2.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 460
+      Encoded tilt units: -46
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 120
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631c01b83d2ff000000df03
+          Response truncated: No
+          Started monotonic: 1299835.954611846
+          Finished monotonic: 1299835.98577105
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 119
+      Observed at: 2026-12-02T17:30:25.801842Z
+      Operation: 3
+      Pan: 96.0
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 61
+      Requested pan: 46.0
+      Requested tilt: -4.6
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 61
+      State: connected
+      Status bytes: 000000
+      Submission: none
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: preview
+    3.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 460
+      Encoded tilt units: -46
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 121
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631c01b83d2ff000000df03
+          Response truncated: No
+          Started monotonic: 1299835.990724864
+          Finished monotonic: 1299836.021724901
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+        2.
+          Sequence: 122
+          Operation: move
+          Request: 0233cc01d2ff0000d303
+          Response: 0633cc01d2ff000020f303
+          Response truncated: No
+          Started monotonic: 1299836.022162642
+          Finished monotonic: 1299836.053575012
+          Category: ok
+          Submission: complete
+          Written: 10
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 121
+      Observed at: 2026-12-02T17:30:25.869655Z
+      Operation: 4
+      Pan: 46.0
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 61
+      Requested pan: 46.0
+      Requested tilt: -4.6
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 62
+      State: submitted
+      Status bytes: 000020
+      Submission: complete
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: move
+  Step phase: move
+  Category: ok
+  Clock quality: unqualified-wall-clock
+  Encoded pan units: 460
+  Encoded tilt units: -46
+  Equipment label: Pelican QPT130
+  Exchanges:
+    1.
+      Sequence: 121
+      Operation: status
+      Request: 023100000000003103
+      Response: 0631c01b83d2ff000000df03
+      Response truncated: No
+      Started monotonic: 1299835.990724864
+      Finished monotonic: 1299836.021724901
+      Category: ok
+      Submission: complete
+      Written: 9
+      Timing reference: owner-process-monotonic
+    2.
+      Sequence: 122
+      Operation: move
+      Request: 0233cc01d2ff0000d303
+      Response: 0633cc01d2ff000020f303
+      Response truncated: No
+      Started monotonic: 1299836.022162642
+      Finished monotonic: 1299836.053575012
+      Category: ok
+      Submission: complete
+      Written: 10
+      Timing reference: owner-process-monotonic
+  Frame: mechanical-pan-tilt-degrees.v1
+  Has observation: Yes
+  Manager id: 1
+  Max change degrees: 360.0
+  Mode: manual
+  Observation sequence: 121
+  Observed at: 2026-12-02T17:30:25.869655Z
+  Pan: 46.0
+  Pan max: 215.0
+  Pan min: -215.0
+  Position reference: protocol-reported-unqualified
+  Possible motion: Yes
+  Preview sequence: 61
+  Requested pan: 46.0
+  Requested tilt: -4.6
+  Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+  Sequence: 62
+  State: submitted
+  Status bytes: 000020
+  Submission: complete
+  Tilt: -4.6
+  Tilt max: 0.0
+  Tilt min: -90.0
+  Units per degree: 10
+  Operation code: 4
+  Finished monotonic: 1299836.057674864
+  Elapsed seconds: 0.15522933308966458
+  Started recorded: Yes
+  Result recorded: Yes
+  Recorded: Yes
+  Partial: No
+  Recording errors: None
+4.
+  Operation: manual
+  Physical state: indeterminate
+  Started monotonic: 1299842.95964349
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.3
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.3
+      Pixhawk: 0.0.1
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Step degrees: 50.0
+  Step direction: No data
+  Category: ok
+  Submission: none
+  Manual enabled: Yes
+  Operation code: manual
+  Finished monotonic: 1299842.974748564
+  Elapsed seconds: 0.015105074038729072
+  Started recorded: Yes
+  Result recorded: Yes
+  Recorded: Yes
+  Partial: No
+  Recording errors: None
+5.
+  Operation: step
+  Physical state: indeterminate
+  Started monotonic: 1299845.079962285
+  Wall clock quality: unconfirmed
+  Ptu id: 1
+  Query only: No
+  Transport: tls-broker
+  Selected context:
+    Device identity:
+      Driver: pl2303
+      Interface number: 00
+      Product id: 23a3
+      Serial number: EBCUb14C705
+      Vendor id: 067b
+    Equipment label: Pelican QPT130
+    Exchange timeout seconds: 1
+    Frame: mechanical-pan-tilt-degrees.v1
+    Max change degrees: 360
+    Model: QPT130
+    No go rectangle: No data
+    Observation max age seconds: 5
+    Pan max: 215
+    Pan min: -215
+    Protocol: PTCR20
+    Protocol address: No data
+    Serial settings:
+      Baudrate: 9600
+      Bytesize: 8
+      Dsrdtr: No
+      Dtr: Yes
+      Parity: N
+      Port: usb-Prolific_Technology_Inc._USB-Serial_Controller_EBCUb14C705-if00-port0
+      Rts: Yes
+      Rtscts: No
+      Stopbits: 1
+      Xonxoff: No
+    Tilt max: 0
+    Tilt min: -90
+  Release identity:
+    Evidence: package_metadata_only
+    Distributions:
+      Satgs: 0.0.1+station.20261203.3
+      Meteor api: 2.2.0+station.20261203.2
+      Stomp.py: 8.1.0+bench.20261117.1
+      Ptu control: 0.0.1+station.20261203.3
+      Pixhawk: 0.0.1
+      Serialptu: 0.0.1+station.20261203.3
+    Source bytes verified: No
+    Target installation verified: No
+  Step degrees: 50.0
+  Step direction: left
+  Steps:
+    1.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 0
+      Encoded tilt units: 0
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 126
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631071b83d2ff0000001803
+          Response truncated: No
+          Started monotonic: 1299845.096122637
+          Finished monotonic: 1299845.127683248
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 125
+      Observed at: 2026-12-02T17:30:34.943805Z
+      Operation: 2
+      Pan: 77.5
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 0
+      Requested pan: 0.0
+      Requested tilt: 0.0
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 66
+      State: connected
+      Status bytes: 000000
+      Submission: none
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: status
+    2.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 275
+      Encoded tilt units: -46
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 127
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631071b83d2ff0000001803
+          Response truncated: No
+          Started monotonic: 1299845.133409933
+          Finished monotonic: 1299845.16462097
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 126
+      Observed at: 2026-12-02T17:30:34.980715Z
+      Operation: 3
+      Pan: 77.5
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 67
+      Requested pan: 27.5
+      Requested tilt: -4.6
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 67
+      State: connected
+      Status bytes: 000000
+      Submission: none
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: preview
+    3.
+      Category: ok
+      Clock quality: unqualified-wall-clock
+      Encoded pan units: 275
+      Encoded tilt units: -46
+      Equipment label: Pelican QPT130
+      Exchanges:
+        1.
+          Sequence: 128
+          Operation: status
+          Request: 023100000000003103
+          Response: 0631071b83d2ff0000001803
+          Response truncated: No
+          Started monotonic: 1299845.169616488
+          Finished monotonic: 1299845.201013563
+          Category: ok
+          Submission: complete
+          Written: 9
+          Timing reference: owner-process-monotonic
+        2.
+          Sequence: 129
+          Operation: move
+          Request: 02331301d2ff00000c03
+          Response: 06331301d2ff0000202c03
+          Response truncated: No
+          Started monotonic: 1299845.201637526
+          Finished monotonic: 1299845.232952674
+          Category: ok
+          Submission: complete
+          Written: 10
+          Timing reference: owner-process-monotonic
+      Frame: mechanical-pan-tilt-degrees.v1
+      Has observation: Yes
+      Manager id: 1
+      Max change degrees: 360.0
+      Mode: manual
+      Observation sequence: 128
+      Observed at: 2026-12-02T17:30:35.049064Z
+      Operation: 4
+      Pan: 27.5
+      Pan max: 215.0
+      Pan min: -215.0
+      Physical state: indeterminate
+      Position reference: protocol-reported-unqualified
+      Possible motion: Yes
+      Preview sequence: 67
+      Requested pan: 27.5
+      Requested tilt: -4.6
+      Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+      Sequence: 68
+      State: submitted
+      Status bytes: 000020
+      Submission: complete
+      Tilt: -4.6
+      Tilt max: 0.0
+      Tilt min: -90.0
+      Units per degree: 10
+      Phase: move
+  Step phase: move
+  Category: ok
+  Clock quality: unqualified-wall-clock
+  Encoded pan units: 275
+  Encoded tilt units: -46
+  Equipment label: Pelican QPT130
+  Exchanges:
+    1.
+      Sequence: 128
+      Operation: status
+      Request: 023100000000003103
+      Response: 0631071b83d2ff0000001803
+      Response truncated: No
+      Started monotonic: 1299845.169616488
+      Finished monotonic: 1299845.201013563
+      Category: ok
+      Submission: complete
+      Written: 9
+      Timing reference: owner-process-monotonic
+    2.
+      Sequence: 129
+      Operation: move
+      Request: 02331301d2ff00000c03
+      Response: 06331301d2ff0000202c03
+      Response truncated: No
+      Started monotonic: 1299845.201637526
+      Finished monotonic: 1299845.232952674
+      Category: ok
+      Submission: complete
+      Written: 10
+      Timing reference: owner-process-monotonic
+  Frame: mechanical-pan-tilt-degrees.v1
+  Has observation: Yes
+  Manager id: 1
+  Max change degrees: 360.0
+  Mode: manual
+  Observation sequence: 128
+  Observed at: 2026-12-02T17:30:35.049064Z
+  Pan: 27.5
+  Pan max: 215.0
+  Pan min: -215.0
+  Position reference: protocol-reported-unqualified
+  Possible motion: Yes
+  Preview sequence: 67
+  Requested pan: 27.5
+  Requested tilt: -4.6
+  Sender: 8501fbef89e98a78303a7f49c6cb9e3f
+  Sequence: 68
+  State: submitted
+  Status bytes: 000020
+  Submission: complete
+  Tilt: -4.6
+  Tilt max: 0.0
+  Tilt min: -90.0
+  Units per degree: 10
+  Operation code: 4
+  Finished monotonic: 1299845.23731734
+  Elapsed seconds: 0.1573550549801439
+  Started recorded: Yes
+  Result recorded: Yes
+  Recorded: Yes
+  Partial: No
+  Recording errors: None
