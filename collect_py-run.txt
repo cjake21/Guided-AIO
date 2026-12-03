@@ -1,1 +1,4 @@
-systemd-analyze --user verify "$HOME/.config/systemd/user/satgs-activemq.service" 2>&1
+admin@guided-arrow-aio-01:~/Downloads/satgs-full-msel-20261203.3 $ systemd-analyze --user verify "$HOME/.config/systemd/user/satgs-activemq.service" 2>&1
+/home/admin/.config/systemd/user/satgs-activemq.service:8: WorkingDirectory= path is not absolute: "/home/admin/satgs-activemq-5.19.12"
+satgs-activemq.service: Unit configuration has fatal error, unit will not be started.
+Unit satgs-activemq.service has a bad unit file setting.
