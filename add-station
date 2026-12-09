@@ -1,0 +1,20 @@
+cd "$HOME/Downloads"
+tar -xzf satgs-full-msel-20261204.8.tar.gz
+cd satgs-full-msel-20261204.8
+
+APP="$HOME/satgs-station-20261204-v8-app-manager"
+BOOTSTRAP="$HOME/satgs-station-20261204-v8-bootstrap"
+STATION="$HOME/satgs/station"
+BROKER="$HOME/satgs-activemq-5.19.12"
+EVIDENCE="$(mktemp -d "$HOME/satgs/station8-acceptance.XXXXXXXX")"
+
+export STOMP_SKIP_HOSTNAME_SCAN=1
+set -o pipefail
+printf 'Evidence folder: %s\n' "$EVIDENCE"
+
+{
+  uname -m
+  /usr/bin/python3.11 --version
+  /usr/bin/python3.11 -c 'import tkinter; print("Tk:", tkinter.TkVersion)'
+  /usr/bin/python3.11 -c 'import json,sys; d=json.load(open(sys.argv[1])); print("Saved profile:", (d.get("operator", {}).get("selection") or {}).get("preset"))' "$STATION/station.json"
+} 2>&1 | tee "$EVIDENCE/00-preflight.txt"
