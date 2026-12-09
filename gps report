@@ -1,3 +1,1 @@
-"$APP/bin/python" -I -B tools/check_installed.py --full
-"$APP/bin/satgs-operator" --format json broker --status --broker-root "$BROKER" --timeout 10
-"$APP/bin/satgs-operator-gui" --workspace "$STATION"
+ps -ww -eo pid=,args= | awk '/(^|[ /])(ptu_manager\.py|pixhawk_manager\.py|ptu_control\.ptu_manager|pixhawk\.pixhawk_manager)( |$)/ && match($0,/--(ptu-id|pix-id)(=|[[:space:]])+[0-9]+/) {print "PID", $1, substr($0,RSTART,RLENGTH); found=1} END {if (!found) print "No standalone telemetry managers found"}'
