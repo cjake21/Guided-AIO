@@ -1,53 +1,13 @@
-Location:
-  Source: Pixhawk GPS snapshot
-  Latitude deg: 42.5051499
-  Longitude deg: -71.2354003
-  Altitude m: 71.2
-Location provenance:
-  Selection origin: gps
-  Gps origin:
-    Altitude reference: mean_sea_level
-    Fix type: 3
-    Horizontal reference: WGS84
-    Observation sequence: 1361
-    Observed at: 2026-12-08T13:52:17.357353+00:00
-    Port: usb-CubePilot_CubeOrange+_3E003A001251333232393436-if00
-    Satellites visible: 20
-    Sensor time basis: boot-microseconds
-    Sensor time usec: 2905378000
-    Session id: bcbc91ba200a47f6aeaecf0e4d365c4e
-    Source: pixhawk_primary_gps
-    Source component: 1
-    Source system: 1
-Altitude reference: mean_sea_level
-Start utc: 2026-12-08T13:42:24+00:00
-Span days: 1.0
-Elevation mask deg: 20.0
-Norad id: 63231
-Source: celestrak_current
-Tle reference time: 2026-12-08 13:52:38 UTC
-Tle provider: CelesTrak
-Tle retrieved at: 2026-12-08T13:52:38.581292+00:00
-Tle epoch utc: 2026-12-08T15:58:02.863487+00:00
-Tle snapshot: Saved with plan
-Refresh performed: Yes
-Opportunities:
-  1.
-    Index: 1
-    Norad id: 63231
-    Rise utc: 2026-12-08T14:29:22.540307+00:00
-    Set utc: 2026-12-08T14:40:52.961877+00:00
-    Rising azimuth deg: 160.02436546044535
-    Setting azimuth deg: 351.27780380629304
-    Maximum elevation deg: 64.81032631717368
-    Circumpolar: No
-  2.
-    Index: 2
-    Norad id: 63231
-    Rise utc: 2026-12-09T03:28:00.187806+00:00
-    Set utc: 2026-12-09T03:39:32.846786+00:00
-    Rising azimuth deg: 13.236955276582547
-    Setting azimuth deg: 189.87212820886097
-    Maximum elevation deg: 74.99540878484831
-    Circumpolar: No
-Execution enabled: 
+cd "$HOME/Downloads"
+tar -xzf satgs-full-msel-20261209.9.tar.gz
+cd satgs-full-msel-20261209.9
+
+APP="$HOME/satgs-station-20261209-v9-app-manager"
+STATION="$HOME/satgs/station"
+BROKER="$HOME/satgs-activemq-5.19.12"
+export STOMP_SKIP_HOSTNAME_SCAN=1
+
+/usr/bin/python3.11 -I -B -S support/release_update.py stage-full \
+  --accept-trusted-native --workspace "$STATION" \
+  --bootstrap "$HOME/satgs-station-20261209-v9-bootstrap" \
+  --application "$APP"
