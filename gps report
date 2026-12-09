@@ -1,1 +1,5 @@
-ps -ww -eo pid=,args= | awk '/(^|[ /])(ptu_manager\.py|pixhawk_manager\.py|ptu_control\.ptu_manager|pixhawk\.pixhawk_manager)( |$)/ && match($0,/--(ptu-id|pix-id)(=|[[:space:]])+[0-9]+/) {print "PID", $1, substr($0,RSTART,RLENGTH); found=1} END {if (!found) print "No standalone telemetry managers found"}'
+REL=satgs-full-msel-20261209.10
+cd "$HOME/Downloads" &&
+  sha256sum -c "$REL.tar.gz.sha256" &&
+  tar -xzf "$REL.tar.gz" &&
+  cd "$REL"
