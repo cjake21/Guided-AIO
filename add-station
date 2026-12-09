@@ -1,4 +1,4 @@
-APP="$HOME/satgs-station-20261204-v8-app-manager"
-BOOTSTRAP="$HOME/satgs-station-20261204-v8-bootstrap"
-STATION="$HOME/satgs/station"
-BROKER="$HOME/satgs-activemq-5.19.12"
+/usr/bin/python3.11 -I -B -S support/release_update.py stage-full \
+  --accept-trusted-native \
+  --workspace "$STATION" --bootstrap "$BOOTSTRAP" --application "$APP" \
+  2>&1 | tee "$EVIDENCE/01-stage-full.txt"
