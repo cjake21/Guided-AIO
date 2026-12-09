@@ -1,4 +1,1 @@
-/usr/bin/python3.11 -I -B -S support/release_update.py stage-full \
-  --accept-trusted-native \
-  --workspace "$STATION" --bootstrap "$BOOTSTRAP" --application "$APP" \
-  2>&1 | tee "$EVIDENCE/01-stage-full.txt"
+EVIDENCE="$(mktemp -d "$HOME/satgs/station8-acceptance.XXXXXXXX")"
