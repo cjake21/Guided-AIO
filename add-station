@@ -1,6 +1,326 @@
-OP="$APP/bin/satgs-operator"
+Evidence folder: /home/admin/satgs/station8-acceptance.2LOyTw4J
+aarch64
+Python 3.11.2
+Tk: 8.6
+Saved profile: full_msel
+admin@guided-arrow-aio-01:~/Downloads/satgs-full-msel-20261204.8 $ /usr/bin/python3.11 -I -B -S support/release_update.py stage-full \
+  --accept-trusted-native \
+  --workspace "$STATION" --bootstrap "$BOOTSTRAP" --application "$APP" \
+  2>&1 | tee "$EVIDENCE/01-stage-full.txt"
+{
+  "application": "/home/admin/satgs-station-20261204-v8-app-manager",
+  "application_selected": false,
+  "bootstrap": "/home/admin/satgs-station-20261204-v8-bootstrap",
+  "bootstrap_log_file": "/home/admin/satgs-station-20261204-v8-bootstrap/satgs-bootstrap.log",
+  "bootstrap_pip": "bundled_pip_26.2",
+  "daily_selection_changed": false,
+  "exit_code": 0,
+  "full_selection_saved": false,
+  "gui_command": [
+    "/home/admin/satgs-station-20261204-v8-app-manager/bin/satgs-operator-gui",
+    "--workspace",
+    "/home/admin/satgs/station"
+  ],
+  "hardware_opened": false,
+  "installation": {
+    "application_selected": false,
+    "attempt_id": "82f297aa65834d10b48dab590bbd10d5",
+    "configuration_saved": false,
+    "environment": "/home/admin/satgs-station-20261204-v8-app-manager",
+    "exit_code": 0,
+    "hardware_opened": false,
+    "log_file": "/home/admin/satgs-station-20261204-v8-app-manager/satgs-install.log",
+    "native_runtime_verified": false,
+    "operation": "install_software",
+    "packages": {
+      "bbdevice": "0.0.1+full.20261124.1",
+      "cyberpowerpdu": "0.0.1+station.20261204.8",
+      "dsi": "0.0.1+station.20261204.8",
+      "meteor-api": "2.2.0+station.20261204.8",
+      "pixhawk": "0.0.1+station.20261203.4",
+      "ptu-control": "0.0.1+station.20261204.8",
+      "satgs": "0.0.1+station.20261204.8",
+      "satgs-post-processing": "0.0.1+station.20261204.8",
+      "serialptu": "0.0.1+station.20261204.8",
+      "signal-hound-control": "0.0.1+station.20261204.8"
+    },
+    "partial": false,
+    "profile_complete": false,
+    "python": "3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0]",
+    "receipt_file": "/home/admin/satgs/station/install-82f297aa65834d10b48dab590bbd10d5-result.json",
+    "result": "installed",
+    "schema": "satgs-software-install.v1",
+    "selection": {
+      "host_roles": [
+        "controller",
+        "pointing_controller",
+        "rf_controller"
+      ],
+      "id": "full_msel",
+      "instances": [],
+      "preset": "full_msel",
+      "release_id": null,
+      "revision": 1,
+      "schema_version": 1,
+      "selections": [
+        {
+          "component": "broker.activemq",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "system"
+        },
+        {
+          "component": "cyberpowerpdu",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "dsi_instruments",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "execution.pass_runner",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "ground_station",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "meteor-api",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "msel_post_processing",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "orbit.pass_finder",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "orchestration.queue_manager",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "pixhawk",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "pointing.dual_gps",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "station_hardware"
+        },
+        {
+          "component": "pointing.pixhawk",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "pointing.ptu",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "pointing.qpt130",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "station_hardware"
+        },
+        {
+          "component": "power.pdu_hpa",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "processing.msel_post_processing",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "recording.signal_hound",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "rf.frontend",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "satgs"
+        },
+        {
+          "component": "sat_tracker",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "serialptu",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "signal_hound",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "signal_hound_native_wrapper",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "repository"
+        },
+        {
+          "component": "time.ntp",
+          "instance_ids": [],
+          "mode": "install",
+          "provider": "system"
+        }
+      ],
+      "target": {
+        "environment": "unknown",
+        "id": "unspecified"
+      }
+    },
+    "services_started": false,
+    "software_complete": true,
+    "station_revision": "0ed77c2a85339ce26bd4da0f09022085768f8876795198ee2f07ebb8ecd65256",
+    "status_command": [
+      "/home/admin/satgs-station-20261204-v8-app-manager/bin/satgs-operator",
+      "--workspace",
+      "/home/admin/satgs/station",
+      "status"
+    ],
+    "unresolved": [
+      {
+        "component": "broker.activemq",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "system"
+      },
+      {
+        "component": "execution.pass_runner",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "orbit.pass_finder",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "orchestration.queue_manager",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "pointing.dual_gps",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "station_hardware"
+      },
+      {
+        "component": "pointing.pixhawk",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "pointing.ptu",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "pointing.qpt130",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "station_hardware"
+      },
+      {
+        "component": "power.pdu_hpa",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "processing.msel_post_processing",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "recording.signal_hound",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "rf.frontend",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "satgs"
+      },
+      {
+        "component": "time.ntp",
+        "instance_ids": [],
+        "mode": "install",
+        "provider": "system"
+      }
+    ],
+    "verification": "distribution_metadata_and_pip_check",
+    "wheelhouse": "/home/admin/Downloads/satgs-full-msel-20261204.8/wheelhouse",
+    "workspace_id": "cf0acc4e578749ebb8f075a49030d5e5"
+  },
+  "native_runtime_verified": false,
+  "operation": "stage_full",
+  "partial": false,
+  "result": "installed",
+  "result_file": "/home/admin/satgs-station-20261204-v8-bootstrap/satgs-stage-full-result.json",
+  "services_started": false,
+  "station_initialization_requested": false,
+  "station_initialized": false,
+  "status_command": [
+    "/home/admin/satgs-station-20261204-v8-app-manager/bin/satgs-operator",
+    "--workspace",
+    "/home/admin/satgs/station",
+    "status"
+  ],
+  "wheelhouse": "/home/admin/Downloads/satgs-full-msel-20261204.8/wheelhouse",
+  "workspace": "/home/admin/satgs/station"
+}
+admin@guided-arrow-aio-01:~/Downloads/satgs-full-msel-20261204.8 $ OP="$APP/bin/satgs-operator"
 
 "$APP/bin/python" -I -B tools/check_installed.py --full \
   2>&1 | tee "$EVIDENCE/02-installed.json"
 
 "$OP" --workspace "$STATION" --format json status > "$EVIDENCE/03-station-status.json"
+{"bootstrap_distributions": ["pip", "setuptools"], "canonical_resource_sha256": "cbff15682b2f28ca4ffd0ec087729f316f92819b19a1da9d2f114c6d5f613666", "distributions": 59, "full_packages": true, "hardware_qualified": false, "manager_packages": true, "native_runtime_verified": false, "native_sdk_loaded": false, "navigation_qualified": false, "origins": {"bbdevice": {"relative_path": "bbdevice/__init__.py", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "cyberpowerpdu": {"relative_path": "cyberpowerpdu/__init__.py", "sha256": "3fbe7cbc6b4719f60e9b8df02e44ec3fad2579da35121885bdbd35307b060185"}, "cyberpowerpdu.pdu_client": {"relative_path": "cyberpowerpdu/pdu_client.py", "sha256": "1a571394f4b35f905ff609f66d19d61846ceaa4d155438a326f7dd272a589a80"}, "cyberpowerpdu.pdu_pb2": {"relative_path": "cyberpowerpdu/pdu_pb2.py", "sha256": "4ba3785ff5335945057e9a954061662efe05f61e06fb83a82d1e74cc87f7933c"}, "dsi": {"relative_path": "dsi/__init__.py", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "dsi.front_end_client": {"relative_path": "dsi/front_end_client.py", "sha256": "21d9aa009f24e88c51d8f251c32919e9b3849713351a90d153e30b46c996dd93"}, "dsi.front_end_msg_pb2": {"relative_path": "dsi/front_end_msg_pb2.py", "sha256": "0f7ef94f5e0a3e5dfb8a29f3f960e7229f6bc6885301b0bc4d5a4a9f07179609"}, "dsi.rf_loopback_client": {"relative_path": "dsi/rf_loopback_client.py", "sha256": "15c206455839b7b65d0fd842a9f9513f9d4e096cb139f2cb79607a6b78503235"}, "google.protobuf.timestamp_pb2": {"relative_path": "google/protobuf/timestamp_pb2.py", "sha256": "888267b8f93efd59cd96f23ea5f2be1b2274db5fe4cd42b8d7c7989fc330f35c"}, "meteor_api": {"relative_path": "meteor_api/__init__.py", "sha256": "ee4c5454a661e8058b21e02e5ec30cfc5a266109fef419a8e4d7f2b82b2e26e3"}, "meteor_api.messenger": {"relative_path": "meteor_api/messenger.py", "sha256": "366e6c68f64022992c6e39f542a717e415393d5f6a34b3abaea8d04547f6c870"}, "meteor_api.protobufs.Meteor_pb2": {"relative_path": "meteor_api/protobufs/Meteor_pb2.py", "sha256": "4554b91065b4c018323454da729a9b8978ff849384242bd98f4a5d6d911f2783"}, "pixhawk": {"relative_path": "pixhawk/__init__.py", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "pixhawk.pixhawk_pb2": {"relative_path": "pixhawk/pixhawk_pb2.py", "sha256": "cee29f92d2df7a6d20f044456ae75624df70338a7f592b12a97bce17cb20b099"}, "post_processing": {"relative_path": "post_processing/__init__.py", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "post_processing.quick_look": {"relative_path": "post_processing/quick_look.py", "sha256": "4a09a40619ee7cdf0c867afde60ef44125cefc1dadbb785f68be1ca8c2627e9f"}, "post_processing.rx_cap_parser": {"relative_path": "post_processing/rx_cap_parser.py", "sha256": "467599bb264c7201c09ba46f45152fe5f29da30b426917dbfbde1e68b052818e"}, "post_processing.telem_parser": {"relative_path": "post_processing/telem_parser.py", "sha256": "96a0fd263bd1eda4d53e9e481cf7a05e927eb4023332b022d3117e9d9951db90"}, "ptu_control": {"relative_path": "ptu_control/__init__.py", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "ptu_control.pointing": {"relative_path": "ptu_control/pointing.py", "sha256": "6039a631dd6768f4e88d7425aaefaf4b7d7199e7d2f58ea975b4229d9498aeb2"}, "ptu_control.ptu_msg_pb2": {"relative_path": "ptu_control/ptu_msg_pb2.py", "sha256": "646e83abe3ddff442491c6a283614e4182c72d8f57cbc0b7d853bca95e0e9ebd"}, "ptu_control.tracking": {"relative_path": "ptu_control/tracking.py", "sha256": "007a599376dfd03052490063eff07a736922a54506a98de17762410f1e6b2e31"}, "satgs": {"relative_path": "satgs/__init__.py", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "satgs._package_layout": {"relative_path": "satgs/_package_layout.py", "sha256": "9fb87ea0d12cbdba02fec26008a0b089559f0629caebb44f856440422a730edb"}, "satgs.deployment": {"relative_path": "satgs/deployment.py", "sha256": "abae58af507140b358140940842a909e921f734065a658d3b066021355f674ad"}, "satgs.jobs_msg_pb2": {"relative_path": "satgs/jobs_msg_pb2.py", "sha256": "57002df7d1c9bf55a9ca9e325a18ad93652b8c453e25f39389494a0a5140c8bf"}, "satgs.runtime_configuration": {"relative_path": "satgs/runtime_configuration.py", "sha256": "276df99c6909cb003ff820281a0e56a81cd1c5ef9df3d732ad8d1aeeed54a82c"}, "serialptu": {"relative_path": "serialptu/__init__.py", "sha256": "af3baea4d81442c3c83c7bfb9c69fe7f5dbec500a6d4cab2d0a5c86b16226f6c"}, "serialptu.proto_impl": {"relative_path": "serialptu/proto_impl.py", "sha256": "19189cf037e185206be23df08658dfab82761a3e0d512ca96e0d80f1f25161c7"}, "signal_hound_control": {"relative_path": "signal_hound_control/__init__.py", "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"}, "signal_hound_control.sh_client": {"relative_path": "signal_hound_control/sh_client.py", "sha256": "531310370553db0781121e4433afe7c1d3686f145036f950d23d98bab2206931"}, "signal_hound_control.sh_sa_client": {"relative_path": "signal_hound_control/sh_sa_client.py", "sha256": "ea5b2fcf282b3055a77899d5c0b9ca0f72cc0665e5539552364209740b677f41"}, "signal_hound_control.sighound_pb2": {"relative_path": "signal_hound_control/sighound_pb2.py", "sha256": "a39a2b356c06a1abf6811f5c120aea15ac5378ffae0e5d187b3da48fd94b00a8"}, "stomp": {"relative_path": "stomp/__init__.py", "sha256": "a7f31ca96cab7a8c479458d0f801cda9fd5df3f312862f69de1662eb7b537cf9"}, "yaml": {"relative_path": "yaml/__init__.py", "sha256": "b19dfcc333d6a75dfd73073901164507252f271b41d3b5f7d85510033a0547a7"}}, "owner_constructed": false, "protobuf_cases": 8, "scope": "installed-package-resource-and-protobuf-check", "status": "pass", "unconfigured_example_rejected": true, "yaml_resources": {"cyberpowerpdu/pdu_config.yaml": "0c989fad4e91ef27a0d66fd0b3a73607de632d98b64f1c68c19758c3c6206c8a", "dsi/front_end_config.yaml": "396c1e3f066d8bd8b9fe3086eda02de4ffa3cb52c56720ea75584e500b3f2cb6", "dsi/port_names.yaml": "fe543d32ed33ffcb22cd72c5dd927045ed1fe7cdc555ae438e14771ceecfb018", "dsi/rf_loopback_config.yaml": "9ba2fe06b73caa0b0ffe1ba1d055aaf8de953b22276a589f87c2b55de476d2e7"}}
