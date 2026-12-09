@@ -1,33 +1,33 @@
 Location:
   Source: Pixhawk GPS snapshot
-  Latitude deg: 42.5051596
-  Longitude deg: -71.23540109999999
-  Altitude m: 77.42
+  Latitude deg: 42.5051499
+  Longitude deg: -71.2354003
+  Altitude m: 71.2
 Location provenance:
   Selection origin: gps
   Gps origin:
     Altitude reference: mean_sea_level
     Fix type: 3
     Horizontal reference: WGS84
-    Observation sequence: 349
-    Observed at: 2026-12-08T13:35:25.307765+00:00
+    Observation sequence: 1361
+    Observed at: 2026-12-08T13:52:17.357353+00:00
     Port: usb-CubePilot_CubeOrange+_3E003A001251333232393436-if00
     Satellites visible: 20
     Sensor time basis: boot-microseconds
-    Sensor time usec: 1893412000
+    Sensor time usec: 2905378000
     Session id: bcbc91ba200a47f6aeaecf0e4d365c4e
     Source: pixhawk_primary_gps
     Source component: 1
     Source system: 1
 Altitude reference: mean_sea_level
-Start utc: 2026-12-08T13:37:07+00:00
+Start utc: 2026-12-08T13:42:24+00:00
 Span days: 1.0
 Elevation mask deg: 20.0
 Norad id: 63231
 Source: celestrak_current
-Tle reference time: 2026-12-08 13:39:04 UTC
+Tle reference time: 2026-12-08 13:52:38 UTC
 Tle provider: CelesTrak
-Tle retrieved at: 2026-12-08T13:39:04.399078+00:00
+Tle retrieved at: 2026-12-08T13:52:38.581292+00:00
 Tle epoch utc: 2026-12-08T15:58:02.863487+00:00
 Tle snapshot: Saved with plan
 Refresh performed: Yes
@@ -35,68 +35,19 @@ Opportunities:
   1.
     Index: 1
     Norad id: 63231
-    Rise utc: 2026-12-08T14:29:22.542315+00:00
-    Set utc: 2026-12-08T14:40:52.959187+00:00
-    Rising azimuth deg: 160.024351800067
-    Setting azimuth deg: 351.2778311270497
-    Maximum elevation deg: 64.81006676998521
+    Rise utc: 2026-12-08T14:29:22.540307+00:00
+    Set utc: 2026-12-08T14:40:52.961877+00:00
+    Rising azimuth deg: 160.02436546044535
+    Setting azimuth deg: 351.27780380629304
+    Maximum elevation deg: 64.81032631717368
     Circumpolar: No
   2.
     Index: 2
     Norad id: 63231
-    Rise utc: 2026-12-09T03:28:00.189851+00:00
-    Set utc: 2026-12-09T03:39:32.844453+00:00
-    Rising azimuth deg: 13.236986012433812
-    Setting azimuth deg: 189.87208722772596
-    Maximum elevation deg: 74.99519021879486
+    Rise utc: 2026-12-09T03:28:00.187806+00:00
+    Set utc: 2026-12-09T03:39:32.846786+00:00
+    Rising azimuth deg: 13.236955276582547
+    Setting azimuth deg: 189.87212820886097
+    Maximum elevation deg: 74.99540878484831
     Circumpolar: No
-Execution enabled: No
-Location:
-  Source: Pixhawk GPS snapshot
-  Latitude deg: 42.5051596
-  Longitude deg: -71.23540109999999
-  Altitude m: 77.42
-Location provenance:
-  Selection origin: gps
-  Gps origin:
-    Altitude reference: mean_sea_level
-    Fix type: 3
-    Horizontal reference: WGS84
-    Observation sequence: 349
-    Observed at: 2026-12-08T13:35:25.307765+00:00
-    Port: usb-CubePilot_CubeOrange+_3E003A001251333232393436-if00
-    Satellites visible: 20
-    Sensor time basis: boot-microseconds
-    Sensor time usec: 1893412000
-    Session id: bcbc91ba200a47f6aeaecf0e4d365c4e
-    Source: pixhawk_primary_gps
-    Source component: 1
-    Source system: 1
-Altitude reference: mean_sea_level
-Start utc: 2025-05-16T03:00:00+00:00
-Span days: 1.0
-Elevation mask deg: 20.0
-Norad id: 25338
-Source: bundled_historical_replay
-Tle reference time: 2025-05-16 02:51:09 UTC
-Refresh performed: No
-Opportunities:
-  1.
-    Index: 1
-    Norad id: 25338
-    Rise utc: 2025-05-16T12:02:34.979495+00:00
-    Set utc: 2025-05-16T12:18:00.621330+00:00
-    Rising azimuth deg: 15.975523893167392
-    Setting azimuth deg: 186.79067470443138
-    Maximum elevation deg: 63.854475493776235
-    Circumpolar: No
-  2.
-    Index: 2
-    Norad id: 25338
-    Rise utc: 2025-05-16T23:22:49.827140+00:00
-    Set utc: 2025-05-16T23:38:16.066062+00:00
-    Rising azimuth deg: 167.55600139784008
-    Setting azimuth deg: 346.0109356542695
-    Maximum elevation deg: 80.25587021943039
-    Circumpolar: No
-Execution enabled: No
+Execution enabled: 
