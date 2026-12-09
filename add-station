@@ -1,4 +1,6 @@
-/usr/bin/python3.11 -I -B -S support/release_update.py stage-full \
-  --accept-trusted-native \
-  --workspace "$STATION" --bootstrap "$BOOTSTRAP" --application "$APP" \
-  2>&1 | tee "$EVIDENCE/01-stage-full.txt"
+OP="$APP/bin/satgs-operator"
+
+"$APP/bin/python" -I -B tools/check_installed.py --full \
+  2>&1 | tee "$EVIDENCE/02-installed.json"
+
+"$OP" --workspace "$STATION" --format json status > "$EVIDENCE/03-station-status.json"
