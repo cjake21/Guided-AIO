@@ -1,13 +1,3 @@
-cd "$HOME/Downloads"
-tar -xzf satgs-full-msel-20261209.9.tar.gz
-cd satgs-full-msel-20261209.9
-
-APP="$HOME/satgs-station-20261209-v9-app-manager"
-STATION="$HOME/satgs/station"
-BROKER="$HOME/satgs-activemq-5.19.12"
-export STOMP_SKIP_HOSTNAME_SCAN=1
-
-/usr/bin/python3.11 -I -B -S support/release_update.py stage-full \
-  --accept-trusted-native --workspace "$STATION" \
-  --bootstrap "$HOME/satgs-station-20261209-v9-bootstrap" \
-  --application "$APP"
+"$APP/bin/python" -I -B tools/check_installed.py --full
+"$APP/bin/satgs-operator" --format json broker --status --broker-root "$BROKER" --timeout 10
+"$APP/bin/satgs-operator-gui" --workspace "$STATION"
