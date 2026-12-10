@@ -1,13 +1,24 @@
-D2XX="$HOME/Downloads/libftd2xx-linux-arm-v8-1.4.33.tgz"
-APP="$HOME/satgs-station-20261209-v11-app-manager"
-DRIVER_DIR="$(mktemp -d /tmp/satgs-d2xx.XXXXXXXX)"
+(
+  set -e
+  APP="$HOME/satgs-station-20261209-v11-app-manager"
+  ARCHIVE="$(find "$HOME/Downloads" -maxdepth 1 -type f -name '*v8*1.4.33*.tgz' -print -quit)"
+  [ -n "$ARCHIVE" ] || { echo "Could not find the ARMv8 1.4.33 archive in Downloads"; exit 1; }
+  echo "Extracting $ARCHIVE"
 
-tar -xzf "$D2XX" -C "$DRIVER_DIR" &&
-  D2XX_SO="$(find "$DRIVER_DIR" -type f -name 'libftd2xx.so.*' -print -quit)" &&
-  test -n "$D2XX_SO" &&
-  file -b "$D2XX_SO" | grep -i aarch64 &&
-  sudo install -m 0755 "$D2XX_SO" "/usr/local/lib/${D2XX_SO##*/}" &&
-  { test -e /usr/local/lib/libftd2xx.so ||
-    sudo ln -s "${D2XX_SO##*/}" /usr/local/lib/libftd2xx.so; } &&
-  sudo ldconfig &&
+  DRIVER_DIR="$(mktemp -d /tmp/satgs-d2xx.XXXXXXXX)"
+  tar -xzf "$ARCHIVE" -C "$DRIVER_DIR"
+  DRIVER="$(find "$DRIVER_DIR" -type f \( -name 'libftd2xx.so' -o -name 'libftd2xx.so.*' \) -print -quit)"
+  [ -n "$DRIVER" ] || { echo "No FTDI shared library found in the archive"; tar -tzf "$ARCHIVE"; exit 1; }
+  file "$DRIVER"
+  file -b "$DRIVER" | grep -qi aarch64 || { echo "Expected a 64-bit ARM library"; exit 1; }
+
+  echo "Installing the FTDI library"
+  sudo install -m 0755 "$DRIVER" /usr/local/lib/libftd2xx.so.1.4.33
+  if [ ! -e /usr/local/lib/libftd2xx.so ]; then
+    sudo ln -s libftd2xx.so.1.4.33 /usr/local/lib/libftd2xx.so
+  fi
+  sudo ldconfig
+
+  ldd "$APP/lib/python3.11/site-packages/bbdevice/libbb_api.so" | grep libftd2xx
   "$APP/bin/python" -I -B -c 'from bbdevice import bb_api; r = bb_api.bb_get_serial_number_list(); print("Receivers detected:", r["device_count"].value)'
+)
