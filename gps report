@@ -1,13 +1,4 @@
-OP="$HOME/satgs-station-20261209-v11-app-manager/bin/satgs-operator"
-STATION="$HOME/satgs/station"
-BROKER="$HOME/satgs-activemq-5.19.12"
-PIXHAWK="/dev/serial/by-id/usb-CubePilot_CubeOrange+_3E003A001251333232393436-if00"
-STAGING="$HOME/satgs/station11-analyzer-staging"
-TRACE="$HOME/satgs/station11-run-data"
-
-ls -l "$PIXHAWK" "$BROKER/owner-connection.json" &&
-  install -d -m 700 "$STAGING" "$TRACE" &&
-  "$OP" --workspace "$STATION" --format json full-msel-services configure \
-    --broker-settings "$BROKER/owner-connection.json" \
-    --pixhawk-port "$PIXHAWK" --pixhawk-id 1 \
-    --staging-root "$STAGING" --trace-root "$TRACE"
+"$HOME/satgs-station-20261209-v11-app-manager/bin/satgs-operator" \
+  --format json broker --status \
+  --broker-root "$HOME/satgs-activemq-5.19.12" \
+  --timeout 10
