@@ -1,24 +1,39 @@
-(
-  set -e
-  APP="$HOME/satgs-station-20261209-v11-app-manager"
-  ARCHIVE="$(find "$HOME/Downloads" -maxdepth 1 -type f -name '*v8*1.4.33*.tgz' -print -quit)"
+admin@guided-arrow-aio-01:~ $ tar -xzf "$D2XX" -C "$DRIVER_DIR" &&
+  D2XX_SO="$(find "$DRIVER_DIR" -type f -name 'libftd2xx.so.*' -print -quit)" &&
+  test -n "$D2XX_SO" &&
+  file -b "$D2XX_SO" | grep -i aarch64 &&
+  sudo install -m 0755 "$D2XX_SO" "/usr/local/lib/${D2XX_SO##*/}" &&
+  { test -e /usr/local/lib/libftd2xx.so ||
+    sudo ln -s "${D2XX_SO##*/}" /usr/local/lib/libftd2xx.so; } &&
+  sudo ldconfig &&
+  "$APP/bin/python" -I -B -c 'from bbdevice import bb_api; r = bb_api.bb_get_serial_number_list(); print("Receivers detected:", r["device_count"].value)'
+admin@guided-arrow-aio-01:~ $ (
+admin@guided-arrow-aio-01:~ $ (
+  set -eHOME/satgs-station-20261209-v11-app-manager"
+  APP="$HOME/satgs-station-20261209-v11-app-manager"e f -name '*v8*1.4.33*.tgz' -print -quit)"
+  ARCHIVE="$(find "$HOME/Downloads" -maxdepth 1 -type f -name '*v8*1.4.33*.tgz' -print -quit)"}
   [ -n "$ARCHIVE" ] || { echo "Could not find the ARMv8 1.4.33 archive in Downloads"; exit 1; }
   echo "Extracting $ARCHIVE"
-
   DRIVER_DIR="$(mktemp -d /tmp/satgs-d2xx.XXXXXXXX)"
-  tar -xzf "$ARCHIVE" -C "$DRIVER_DIR"
+  DRIVER_DIR="$(mktemp -d /tmp/satgs-d2xx.XXXXXXXX)"
+  tar -xzf "$ARCHIVE" -C "$DRIVER_DIR" \( -name 'libftd2xx.so' -o -name 'libftd2xx.so.*' \) -print -quit)"
   DRIVER="$(find "$DRIVER_DIR" -type f \( -name 'libftd2xx.so' -o -name 'libftd2xx.so.*' \) -print -quit)"
   [ -n "$DRIVER" ] || { echo "No FTDI shared library found in the archive"; tar -tzf "$ARCHIVE"; exit 1; }
-  file "$DRIVER"
+  file "$DRIVER"ER" | grep -qi aarch64 || { echo "Expected a 64-bit ARM library"; exit 1; }
   file -b "$DRIVER" | grep -qi aarch64 || { echo "Expected a 64-bit ARM library"; exit 1; }
-
   echo "Installing the FTDI library"
+  echo "Installing the FTDI library"r/local/lib/libftd2xx.so.1.4.33
   sudo install -m 0755 "$DRIVER" /usr/local/lib/libftd2xx.so.1.4.33
-  if [ ! -e /usr/local/lib/libftd2xx.so ]; then
+  if [ ! -e /usr/local/lib/libftd2xx.so ]; thenib/libftd2xx.so
     sudo ln -s libftd2xx.so.1.4.33 /usr/local/lib/libftd2xx.so
-  fi
+  fido ldconfig
   sudo ldconfig
-
   ldd "$APP/lib/python3.11/site-packages/bbdevice/libbb_api.so" | grep libftd2xx
-  "$APP/bin/python" -I -B -c 'from bbdevice import bb_api; r = bb_api.bb_get_serial_number_list(); print("Receivers detected:", r["device_count"].value)'
+  ldd "$APP/lib/python3.11/site-packages/bbdevice/libbb_api.so" | grep libftd2xxial_number_list(); print("Receivers detected  "$APP/bin/python" -I -B -c 'from bbdevice import bb_api; r = bb_api.bb_get_serial_number_list(); print("Receivers detected:", r["device_count"].value)'
 )
+Extracting /home/admin/Downloads/libftd2xx-linux-arm-v8-1.4.33.tgz
+/tmp/satgs-d2xx.876K3j5P/linux-arm-v8/libftd2xx.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=efbad0aa041353ebda74bd88dafd111930f5c023, with debug_info, not stripped
+Installing the FTDI library
+	libftd2xx.so => /usr/local/lib/libftd2xx.so (0x00007fff7f200000)
+Receivers detected: 0
+admin@guided-arrow-aio-01:~ $ 
