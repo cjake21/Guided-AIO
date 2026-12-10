@@ -1,4 +1,1 @@
-Reviewed: NORAD 63231, pass 3
-2026-12-10T15:11:06.976134+00:00 to 2026-12-10T15:22:21.574262+00:00
-PTU [] | GPS [1] | 30 seconds
-Start capture during the selected pass window.
+"$HOME/satgs-station-20261209-v11-app-manager/bin/satgs-operator" --workspace "$HOME/satgs/station" full-msel-services stop
