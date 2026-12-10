@@ -1,18 +1,8 @@
-REL=satgs-full-msel-20261209.11
-APP="$HOME/satgs-station-20261209-v11-app-manager"
-BOOTSTRAP="$HOME/satgs-station-20261209-v11-bootstrap"
-STATION="$HOME/satgs/station"
-BROKER="$HOME/satgs-activemq-5.19.12"
-EVIDENCE="$(mktemp -d "$HOME/satgs/station11-acceptance.XXXXXXXX")"
-export STOMP_SKIP_HOSTNAME_SCAN=1
-set -o pipefail
-printf 'Evidence folder %s\n' "$EVIDENCE"
-
-cd "$HOME/Downloads" &&
-  sha256sum -c "$REL.tar.gz.sha256" &&
-  tar -xzf "$REL.tar.gz" &&
-  cd "$REL" &&
-  /usr/bin/python3.11 -I -B -S support/release_update.py stage-full \
-    --accept-trusted-native --workspace "$STATION" \
-    --bootstrap "$BOOTSTRAP" --application "$APP" \
-  2>&1 | tee "$EVIDENCE/01-stage-full.txt"
+OP="$APP/bin/satgs-operator"
+"$APP/bin/python" -I -B -c 'from importlib.metadata import version; print(version("satgs"))' \
+  | tee "$EVIDENCE/02-version.txt"
+"$APP/bin/python" -I -B tools/check_installed.py --full \
+  | tee "$EVIDENCE/03-installed.json"
+"$OP" --format json broker --status --broker-root "$BROKER" --timeout 10 \
+  | tee "$EVIDENCE/04-broker.json"
+timedatectl show --property=NTPSynchronized --value
