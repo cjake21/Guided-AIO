@@ -1,21 +1,9 @@
-admin@guided-arrow-aio-01:~ $ OP="$HOME/satgs-station-20261209-v11-app-manager/bin/satgs-operator"
-STATION="$HOME/satgs/station"
-BROKER="$HOME/satgs-activemq-5.19.12"
-PIXHAWK="/dev/serial/by-id/usb-CubePilot_CubeOrange+_3E003A001251333232393436-if00"
-STAGING="$HOME/satgs/station11-analyzer-staging"
-TRACE="$HOME/satgs/station11-run-data"
+APP="$HOME/satgs-station-20261209-v11-app-manager"
+RELEASE="$HOME/Downloads/satgs-full-msel-20261209.11"
+BB="$APP/lib/python3.11/site-packages/bbdevice/libbb_api.so"
 
-ls -l "$PIXHAWK" "$BROKER/owner-connection.json" &&
-  install -d -m 700 "$STAGING" "$TRACE" &&
-  "$OP" --workspace "$STATION" --format json full-msel-services configure \
-    --broker-settings "$BROKER/owner-connection.json" \
-    --pixhawk-port "$PIXHAWK" --pixhawk-id 1 \
-    --staging-root "$STAGING" --trace-root "$TRACE"
-lrwxrwxrwx 1 root  root    13 Dec  8 07:17 /dev/serial/by-id/usb-CubePilot_CubeOrange+_3E003A001251333232393436-if00 -> ../../ttyACM0
--rw------- 1 admin admin 1380 Dec  2 11:16 /home/admin/satgs-activemq-5.19.12/owner-connection.json
-{"result": {"configuration": "/home/admin/satgs/station/full-msel-services.json", "exit_code": 0, "operation": "configure_instruments", "pixhawk_manager_id": 1, "result": "saved"}, "status": "PASS"}
-admin@guided-arrow-aio-01:~ $ "$HOME/satgs-station-20261209-v11-app-manager/bin/satgs-operator" \
-  --format json broker --status \
-  --broker-root "$HOME/satgs-activemq-5.19.12" \
-  --timeout 10
-{"result": {"already_running": false, "broker_root": "/home/admin/satgs-activemq-5.19.12", "category": "ok", "cleanup": [], "endpoint": "127.0.0.1:61614", "exit_code": 0, "hardware_opened": false, "last_checked_at": "2026-12-09T12:49:58.633083+00:00", "last_messaging_category": "ok", "message": "Messaging ready: TLS authentication and message receipt passed.", "message_received": true, "operation": "broker_status", "result": "PASS", "service_exec_status": "0", "service_fragment_path": "/home/admin/.config/systemd/user/satgs-activemq.service", "service_load_error": "", "service_load_state": "loaded", "service_needs_reload": "no", "service_ownership": "user-service", "service_registration_updated": false, "service_result": "success", "service_state": "active", "service_sub_state": "running", "service_unit_file_state": "linked", "service_unit_updated": false, "start_requested": false, "started_by_this_call": false, "state": "ready", "station_changed": false}, "status": "PASS"}
+install -m 644 \
+  "$RELEASE/vendor/signal-hound/device_apis/bb_series/lib/aarch64/libbb_api.so.5.0.12" \
+  "$BB" &&
+ldd "$BB" &&
+"$APP/bin/python" -I -B -c 'from bbdevice import bb_api; r = bb_api.bb_get_serial_number_list(); print("Receivers detected:", r["device_count"].value)'
